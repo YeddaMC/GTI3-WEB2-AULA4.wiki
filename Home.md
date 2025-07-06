@@ -26,4 +26,17 @@ $2, $5, $10, $20, $50, e $100.
 
 https://github.com/YeddaMC/GTI3-WEB2-AULA4/tree/main/exercicio4
 
+#jáTemCaraDeWeb
+### 5. O quiosque IFPR (Instantes Frios de Prazer Refrescante) quer controlar seus pedidos de bebidas.
+Neste quiosque, os clientes podem pedir Água, Chá ou Soda Italiana em uma determinada quantidade.
+A solução deve perguntar ao usuário o que ele irá beber e quantas unidades.
+Com estas informações, informe o valor total do pedido (use a tabela de preços
+ao lado). Depois, a solução deve receber um valor que foi pago pelo cliente e
+mostrar na tela quanto de troco é necessário devolver para o cliente.
+OBS. usei session
+
+https://github.com/YeddaMC/GTI3-WEB2-AULA4/tree/main/exercicio5
+
+
+
 
