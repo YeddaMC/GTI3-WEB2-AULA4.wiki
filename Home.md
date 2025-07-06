@@ -11,7 +11,7 @@ https://github.com/YeddaMC/GTI3-WEB2-AULA4/tree/main/exercicio%201
 https://github.com/YeddaMC/GTI3-WEB2-AULA4/tree/main/exercicio2
 
 ####DeveriaRodarDePrimeira
-3. Crie um formulário HTML que receba o peso de uma pessoa (em kg) e, ao ser enviado, o programa
+###3. Crie um formulário HTML que receba o peso de uma pessoa (em kg) e, ao ser enviado, o programa
 PHP deve calcular e exibir a quantidade ideal de água que essa pessoa deve beber por dia (em litros).
 A recomendação geral é que uma pessoa deve beber 0,035 litros de água para cada quilograma de
 peso corporal.
