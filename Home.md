@@ -19,4 +19,11 @@ peso corporal.
 
 https://github.com/YeddaMC/GTI3-WEB2-AULA4/tree/main/exercicio%203
 
+#DeveriaRodarDePrimeira #sqn #euAcredito
+### 4. FUP que recebe um valor de um formulário HTML representando uma quantia em dinheiro e
+mostra a quantidade mínima de cédulas necessárias para pagar tal valor. Considere cédulas de $1,
+$2, $5, $10, $20, $50, e $100.
+
+https://github.com/YeddaMC/GTI3-WEB2-AULA4/tree/main/exercicio4
+
 
