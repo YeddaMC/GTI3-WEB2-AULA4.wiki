@@ -37,6 +37,15 @@ OBS. usei session
 
 https://github.com/YeddaMC/GTI3-WEB2-AULA4/tree/main/exercicio5
 
+#VislumbreDoFuturo
+### 7. FUP com um formulário HTML com dados de cadastro de um usuário (contendo e-mail, senha, nome e
+nascimento). Ao ser enviado, o formulário deverá enviar os dados para a própria página onde ele está e
+mostrar na tela uma instrução em SQL para inserir tais dados em um banco de dados relacional SQL (perceba
+que a página contendo o formulário que envia os dados é a mesma página que recebe os dados; utilize o PHP
+para controlar este fluxo).
+
+https://github.com/YeddaMC/GTI3-WEB2-AULA4/tree/main/exercicio7
+
 
 
 
